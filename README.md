@@ -1,10 +1,10 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=220&section=header&text=Ahmad%20Fahrudin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20AI%20%7C%20Unity%203D&descSize=20&descAlignY=55)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=220&section=header&text=Ahmad%20Fahrudin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Cycle%20Software%20Engineer%20%7C%20Web%20%2B%20AI%20%2B%20Games&descSize=20&descAlignY=55)
 
 <div align="center">
 
 ## ⚠️ Github Lama Ditangguhkan, Ini Github Baru
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Fullstack+Developer;Building+Web+%2B+AI+%2B+Games;Realtime+Translator+%7C+Laravel+%7C+Vue+%7C+Go;From+Indonesia+%F0%9F%87%AE%F0%9F%87%A9)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Full-Cycle+Software+Engineer;Building+Web+%2B+AI+%2B+Games;Code+%E2%80%A2+Test+%E2%80%A2+Deploy+%E2%80%A2+Monitor;From+Indonesia+%F0%9F%87%AE%F0%9F%87%A9)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ahmad-fahrudin&color=7aa2f7&style=flat)
 ![GitHub followers](https://img.shields.io/github/followers/ahmad-fahrudin?label=Followers&style=social)
@@ -19,12 +19,15 @@
 
 <img align="right" width="320" src="https://github-readme-stats.vercel.app/api?username=ahmad-fahrudin&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="stats" />
 
-- 💻 **Fullstack Developer** from Indonesia
+- 💻 **Full-Cycle Software Engineer** from Indonesia — I build apps end-to-end, from code to production
 - 🛠️ I build web apps with **Laravel, Vue, React, NestJS, and Go**
+- 🔄 **End-to-end:** design & code → test → build & deploy → monitor
+- 🧪 Exploring **QA Automation** — Playwright + TypeScript, API testing with Postman
+- 🚀 Exploring **DevOps** — Docker, GitHub Actions, Nginx, VPS deployment
 - 🤖 Currently exploring **AI** — I built a realtime 2-way voice translator with Whisper + NLLB + Piper
 - 🎮 Learning **Unity 3D** and building my first 3D game
 - 🌱 Always learning, always building something new
-- 💬 Ask me about Laravel, Vue, Go, or AI audio
+- 💬 Ask me about Laravel, Vue, Go, AI audio, or end-to-end deployment
 
 <br clear="right" />
 
@@ -38,15 +41,30 @@
 ![JS](https://skillicons.dev/icons?i=js,ts,vue,react,nodejs,nestjs)
 ![Other](https://skillicons.dev/icons?i=go,python,docker,git,github,linux)
 ![Frontend](https://skillicons.dev/icons?i=html,css,tailwind,unity,blender)
+![QA & DevOps](https://skillicons.dev/icons?i=playwright,postman,githubactions,nginx)
 
 </div>
+
+### 🔄 End-to-End — What I Do
+
+```text
+💡 Idea → 💻 Build → 🧪 Test → 🚀 Deploy → 📊 Monitor
+
+Build:   Vue / React + Laravel / NestJS / Go + PostgreSQL / MySQL
+Test:    Manual QA + Playwright Automation + Postman API Testing
+Deploy:  Docker + GitHub Actions + Nginx + VPS
+Monitor: Logs, uptime & backup
+```
 
 ### My Focus
 
 ```text
 PHP / Laravel     ██████████  90%
 JavaScript / Vue  █████████░  85%
+Backend / API     █████████░  85%
 Go / NestJS       ████████░░  75%
+QA / Playwright   ██████░░░░  60%  ← building now
+DevOps / Deploy   ██████░░░░  60%  ← building now
 Python / AI       ██████░░░░  60%
 Unity 3D / Games  █████░░░░░  50%  ← learning now
 ```
